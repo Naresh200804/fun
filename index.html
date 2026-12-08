@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>24K Kraft Brewzz — Craft Microbrewery &amp; Royal Kitchen | Viman Nagar, Pune</title>
+  <meta name="description" content="24K Kraft Brewzz in Viman Nagar, Pune — Craft microbrewery, signature cocktails, royal Indian grills &amp; global bowls on Nagar Road. Open daily 12 PM – 12 Midnight." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas class="stars-canvas" aria-hidden="true"></canvas>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="header-left">
+      <button class="menu-trigger" type="button" data-nav-open aria-label="Open navigation menu">
+        <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>MENU</span>
+      </button>
+    </div>
+
+    <a href="index.html" class="brand-crest" aria-label="24K Kraft Brewzz Home">
+      <svg viewBox="0 0 210 88" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="24K Kraft Brewzz Crest">
+        <defs>
+          <linearGradient id="goldCrest" x1="0" y1="0" x2="210" y2="88" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#9A7A34" />
+            <stop offset="38%" stop-color="#EFD79A" />
+            <stop offset="68%" stop-color="#C9A24B" />
+            <stop offset="100%" stop-color="#F4E6BC" />
+          </linearGradient>
+        </defs>
+        <path d="M52 16 C78 6, 132 6, 158 16" stroke="url(#goldCrest)" stroke-width="1" opacity="0.65" />
+        <polygon points="105,6 108,12 105,18 102,12" fill="url(#goldCrest)" />
+        <text x="105" y="47" text-anchor="middle" fill="url(#goldCrest)" font-family="Cormorant Garamond, serif" font-size="31" font-weight="500" letter-spacing="4">24K</text>
+        <text x="105" y="65" text-anchor="middle" fill="#F6F1E7" font-family="Manrope, sans-serif" font-size="10.5" font-weight="600" letter-spacing="5.5">KRAFT BREWZZ</text>
+        <text x="105" y="79" text-anchor="middle" fill="#C9A24B" font-family="Manrope, sans-serif" font-size="7.5" font-weight="600" letter-spacing="3.2">VIMAN NAGAR · PUNE</text>
+      </svg>
+    </a>
+
+    <div class="header-right">
+      <a href="https://www.zomato.com/pune/24k-kraft-brewzz-viman-nagar/order" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">ORDER ↗</a>
+      <button type="button" data-open-reserve class="btn btn-gold btn-sm">RESERVE ↗</button>
+    </div>
+  </header>
+
+  <!-- Full-Screen Navigation Drawer -->
+  <aside class="nav-overlay" aria-hidden="true">
+    <div class="nav-overlay__top">
+      <span class="eyebrow">24K KRAFT BREWZZ</span>
+      <button type="button" class="nav-close" data-nav-close>CLOSE ✕</button>
+    </div>
+    <div class="nav-overlay__grid">
+      <nav class="nav-overlay__main" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active"><span class="num">00</span> Home</a>
+        <a href="story.html" class="nav-link"><span class="num">01</span> Our Story</a>
+        <a href="menu.html" class="nav-link"><span class="num">02</span> The Menu</a>
+        <a href="gallery.html" class="nav-link"><span class="num">03</span> Gallery</a>
+        <a href="private-dining.html" class="nav-link"><span class="num">04</span> Private Dining &amp; Events</a>
+        <a href="contact.html" class="nav-link"><span class="num">05</span> Visit &amp; Contact</a>
+        <div class="nav-overlay__ctas">
+          <button type="button" data-open-reserve class="btn btn-gold">RESERVE A TABLE ↗</button>
+          <a href="https://www.zomato.com/pune/24k-kraft-brewzz-viman-nagar/order" target="_blank" rel="noopener" class="btn btn-ghost">ORDER ONLINE ↗</a>
+        </div>
+      </nav>
+      <div class="nav-aside">
+        <div class="nav-aside__block">
+          <h4>Find Us</h4>
+          <p>Survey 30/3A, 30/3B, 31/1, 32/1, 32/1A &amp; 1B,<br />Nagar Road, Viman Nagar, Pune 411014</p>
+        </div>
+        <div class="nav-aside__block">
+          <h4>Reservations &amp; Desk</h4>
+          <a href="tel:+918235242424">+91 82352 42424</a>
+          <a href="tel:+917415782424">+91 74157 82424</a>
+          <p style="margin-top:6px;">Open Daily · 12:00 PM – 12:00 Midnight</p>
+        </div>
+        <div class="nav-aside__block">
+          <h4>Explore On</h4>
+          <div class="social-row">
+            <a href="https://www.zomato.com/pune/24k-kraft-brewzz-viman-nagar" target="_blank" rel="noopener" class="social-btn" aria-label="Zomato Profile">Z</a>
+            <a href="https://www.google.com/maps/dir/?api=1&destination=18.5609250582,73.9119517431" target="_blank" rel="noopener" class="social-btn" aria-label="Google Maps Directions">M</a>
+            <a href="contact.html" class="social-btn" aria-label="Contact Page">C</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="hero__media">
+        <img src="https://b.zmtcdn.com/data/pictures/8/20039838/281c3fcfa274152c4ca858405442cf52_featured_v2.jpg?output-format=webp" alt="24K Kraft Brewzz taproom and dining room in Viman Nagar, Pune" />
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="hero__inner">
+        <span class="eyebrow center">VIMAN NAGAR · NAGAR ROAD, PUNE</span>
+        <h1 class="display">24K Kraft <em>Brewzz</em></h1>
+        <p class="hero__sub">
+          A nocturnal microbrewery and royal kitchen where small-batch craft pours meet charcoal-kissed tandoor plates, coastal curries, and vibrant evenings in Pune.
+        </p>
+        <div class="hero__ctas">
+          <a href="menu.html" class="btn btn-ghost">VIEW THE MENU</a>
+          <button type="button" data-open-reserve class="btn btn-gold">RESERVE A TABLE <span class="arrow">→</span></button>
+        </div>
+      </div>
+      <a href="#story" class="scroll-cue" aria-label="Scroll to story">
+        <span>BEGIN THE EXPERIENCE</span>
+        <span class="scroll-rail"></span>
+      </a>
+    </section>
+
+    <!-- 2. Story Split -->
+    <section id="story" class="section">
+      <div class="wrap story-grid">
+        <div class="story__visual reveal">
+          <img src="https://b.zmtcdn.com/data/pictures/8/20039838/56efbd7754a516d65b4e7dd49ecef40c.jpeg?output-format=webp" alt="24K Kraft Brewzz interior ambience" />
+          <span class="story__tag">Est. in Pune · 3 Outlets</span>
+        </div>
+        <div class="story__body reveal">
+          <span class="eyebrow">WHAT IS 24K?</span>
+          <h2 class="h2">Crafted in <em>gold</em>, poured with soul.</h2>
+          <p>
+            Featured among Pune's finest microbreweries and best pubs on Zomato, 24K Kraft Brewzz brings together an expansive Nagar Road taproom, intimate booth seating, and breezy outdoor tables designed for unhurried nights.
+          </p>
+          <p>
+            Our kitchen bridges royal Indian craft — from Lucknowi Mutton Galouti and Maharashtrian Kala Masala Rassa to Malvani coastal curries — alongside hand-stretched Romana pizzas, Asian small plates, and crisp bar bites tuned to every pint.
+          </p>
+          <p>
+            Whether it is an afternoon lunch, an open-mic Thursday, or a late-night DJ celebration with friends, every detail is tuned to warm hospitality and quick, attentive service.
+          </p>
+          <blockquote class="pullquote">
+            “Great food, great service, captivating decor, and fresh craft pours that turn every table into a celebration.”
+            <cite>— 24K Kraft Brewzz, Viman Nagar</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gold Ribbon Marquee -->
+    <div class="band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>Finest Microbreweries in Pune</span><span class="marquee-dot"></span>
+          <span>Craft Beer Pints from ₹250</span><span class="marquee-dot"></span>
+          <span>4.5 ★ Dining across 2,379+ Reviews</span><span class="marquee-dot"></span>
+          <span>Royal Indian &amp; Global Kitchen</span><span class="marquee-dot"></span>
+          <span>DJ &amp; Open Mic Nights</span><span class="marquee-dot"></span>
+          <span>Open Daily 12 PM – 12 Midnight</span><span class="marquee-dot"></span>
+        </div>
+        <div class="marquee-group">
+          <span>Finest Microbreweries in Pune</span><span class="marquee-dot"></span>
+          <span>Craft Beer Pints from ₹250</span><span class="marquee-dot"></span>
+          <span>4.5 ★ Dining across 2,379+ Reviews</span><span class="marquee-dot"></span>
+          <span>Royal Indian &amp; Global Kitchen</span><span class="marquee-dot"></span>
+          <span>DJ &amp; Open Mic Nights</span><span class="marquee-dot"></span>
+          <span>Open Daily 12 PM – 12 Midnight</span><span class="marquee-dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Masterpieces Signature Plates Carousel -->
+    <section class="section masterpieces">
+      <div class="wrap section-head center reveal">
+        <span class="eyebrow center">THE MASTERPIECES</span>
+        <h2 class="h2">Crafted icons &amp; <em class="gold-text">signature plates.</em></h2>
+        <p class="lede">Drag or glide through the house favourites that define our bar and kitchen.</p>
+      </div>
+
+      <div class="mp-slider-wrap reveal">
+        <div class="mp-track">
+          <article class="mp-item">
+            <div class="mp-plate"><img src="https://b.zmtcdn.com/data/pictures/8/20039838/79d502dcbee4ca1016b3a2afa7f57bc0.jpg?output-format=webp" alt="Lucknowi Mutton Galouti Kebab" loading="lazy" /></div>
+            <h3>Lucknowi Mutton Galouti</h3>
+            <span>Royal Appetizer · ₹739</span>
+          </article>
+          <article class="mp-item">
+            <div class="mp-plate"><img src="https://b.zmtcdn.com/data/pictures/8/20039838/dc71250db0feeb3a39dd1a92d2b46693.jpg?output-format=webp" alt="24K Craft Tap Pours" loading="lazy" /></div>
+            <h3>24K Craft Tap Pours</h3>
+            <span>Microbrewery · ₹250+ Pint</span>
+          </article>
+          <article class="mp-item">
+            <div class="mp-plate"><img src="https://b.zmtcdn.com/data/pictures/8/20039838/ded23d1f1b9abc5b7ceb52b26abfd606.jpg?output-format=webp" alt="Romana Style Pizza" loading="lazy" /></div>
+            <h3>Chicken Tikka Romana</h3>
+            <span>12" Thin Crust · ₹669</span>
+          </article>
+          <article class="mp-item">
+            <div class="mp-plate"><img src="https://b.zmtcdn.com/data/pictures/8/20039838/564cbd26c27b45a828a0e82b3e4a9a72.jpg?output-format=webp" alt="Patra Ni Machhi" loading="lazy" /></div>
+            <h3>Patra Ni Machhi</h3>
+            <span>Coastal Parcels · ₹639</span>
+          </article>
+          <article class="mp-item">
+            <div class="mp-plate"><img src="https://b.zmtcdn.com/data/pictures/8/20039838/e06144242895f0e77fe1f234b3f6096f.jpg?output-format=webp" alt="Artisanal Bar Bites" loading="lazy" /></div>
+            <h3>Kheema &amp; Bruschetta Bites</h3>
+            <span>Taproom Small Plate · ₹479</span>
+          </article>
+          <article class="mp-item">
+            <div class="mp-plate"><img src="https://b.zmtcdn.com/data/pictures/8/20039838/8fa8647a570447f01d7d58620d16359c.jpg?output-format=webp" alt="Royal Tandoor Skewers" loading="lazy" /></div>
+            <h3>Tandoori Tikka Skewers</h3>
+            <span>Charcoal Grill · ₹599</span>
+          </article>
+          <article class="mp-item">
+            <div class="mp-plate"><img src="https://b.zmtcdn.com/data/pictures/8/20039838/e102c9768642e8b7d5cecf7646c22e93.jpg?output-format=webp" alt="Signature Cocktails" loading="lazy" /></div>
+            <h3>Signature House Cocktails</h3>
+            <span>Craft Bar · 16-Page Catalog</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="mp-controls">
+        <button type="button" class="circle-nav" data-mp-prev aria-label="Previous dish">←</button>
+        <button type="button" class="circle-nav" data-mp-next aria-label="Next dish">→</button>
+      </div>
+    </section>
+
+    <!-- 4. Explore the Menu Course by Course -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head-split reveal">
+          <div>
+            <span class="eyebrow">THE CUISINE</span>
+            <h2 class="h2">Explore the menu, <em>course by course.</em></h2>
+          </div>
+          <p class="lede" style="max-width:42ch;">
+            197+ dishes across North Indian, Mughlai, Asian, Italian, and coastal seafood — curated to pair with house-brewed pints and signature cocktails.
+          </p>
+        </div>
+
+        <div class="region-row reveal">
+          <a href="menu.html#cat-craft-bar" class="region-card">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/e102c9768642e8b7d5cecf7646c22e93.jpg?output-format=webp" alt="Craft Beer & Cocktails" loading="lazy" />
+            <div class="region-card__content">
+              <div class="region-card__tag">TAPROOM &amp; BAR</div>
+              <h3>Craft &amp; Cocktails</h3>
+              <p>House pints from ₹250 &amp; signature mixes.</p>
+            </div>
+          </a>
+          <a href="menu.html#cat-small-plates" class="region-card">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/e06144242895f0e77fe1f234b3f6096f.jpg?output-format=webp" alt="Bar Bites and Small Plates" loading="lazy" />
+            <div class="region-card__content">
+              <div class="region-card__tag">33 SELECTIONS</div>
+              <h3>Bar Bites &amp; Baos</h3>
+              <p>Kharda fries, baos, wings &amp; wok plates.</p>
+            </div>
+          </a>
+          <a href="menu.html#cat-royal-nonveg" class="region-card">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/8fa8647a570447f01d7d58620d16359c.jpg?output-format=webp" alt="Royal Tandoor Grills" loading="lazy" />
+            <div class="region-card__content">
+              <div class="region-card__tag">38 KEBABS &amp; ROASTS</div>
+              <h3>Royal Tandoor</h3>
+              <p>Galouti, Mangalore ghee roast &amp; tikkas.</p>
+            </div>
+          </a>
+          <a href="menu.html#cat-main-nonveg" class="region-card">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/564cbd26c27b45a828a0e82b3e4a9a72.jpg?output-format=webp" alt="Royal Regional & Coastal Specialties" loading="lazy" />
+            <div class="region-card__content">
+              <div class="region-card__tag">34 ROYAL CURRIES</div>
+              <h3>Regional &amp; Coastal</h3>
+              <p>Patra ni Machhi, Kala Masala &amp; Malvani fish.</p>
+            </div>
+          </a>
+          <a href="menu.html#cat-pizzas" class="region-card">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/ded23d1f1b9abc5b7ceb52b26abfd606.jpg?output-format=webp" alt="Romana Pizzas and Pasta" loading="lazy" />
+            <div class="region-card__content">
+              <div class="region-card__tag">ITALIAN &amp; ASIAN</div>
+              <h3>Romana &amp; Bowls</h3>
+              <p>12" thin-crust pies, lasagne &amp; Thai curries.</p>
+            </div>
+          </a>
+          <a href="menu.html#cat-biryani-rice" class="region-card">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/6a91d962c6caaf5eb1ee68a2e9fd27ad.jpg?output-format=webp" alt="Biryani and Desserts" loading="lazy" />
+            <div class="region-card__content">
+              <div class="region-card__tag">DUM PUKHT &amp; SWEETS</div>
+              <h3>Biryani &amp; Finale</h3>
+              <p>Dum biryanis, Donne pulao &amp; Kunafe.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Full-Bleed Kitchen & Taproom Banner -->
+    <section class="fullbleed">
+      <div class="fullbleed__bg" style="background-image: url('https://b.zmtcdn.com/data/pictures/8/20039838/e3fa19813f9346d67e39ae2e9c8a66e6.jpg?output-format=webp');"></div>
+      <div class="fullbleed__scrim"></div>
+      <div class="fullbleed__inner reveal">
+        <span class="eyebrow center">FROM OUR TAPROOM &amp; KITCHEN</span>
+        <h2 class="h2">A feast worth <em class="gold-text">gathering for.</em></h2>
+        <p class="lede">
+          Whether you choose an airy outdoor table at dusk or a plush indoor booth beside the music, every course arrives briskly from our open flame and cold taps.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. Signature Dishes Asymmetric Bento Grid -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow center">SIGNATURE CREATIONS</span>
+          <h2 class="h2">Plates that define <em>24K Kraft Brewzz.</em></h2>
+        </div>
+
+        <div class="dishes-grid reveal">
+          <article class="dish-card span-7">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/fc27b6be22ea2713086523e0b901a67b.jpg?output-format=webp" alt="Royal Indian Platter" loading="lazy" />
+            <span class="badge">House Favourite</span>
+            <div class="dish-card__body">
+              <div class="dish-card__head">
+                <h3>Desi Butter Chicken &amp; Naan</h3>
+                <span class="dish-card__price">₹659</span>
+              </div>
+              <p>Charcoal-roasted chicken simmered in velvety tomato makhanwala, served with clay-oven naan.</p>
+            </div>
+          </article>
+
+          <article class="dish-card span-5">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/79d502dcbee4ca1016b3a2afa7f57bc0.jpg?output-format=webp" alt="Lucknowi Mutton Galouti Kebab" loading="lazy" />
+            <span class="badge">Royal Heritage</span>
+            <div class="dish-card__body">
+              <div class="dish-card__head">
+                <h3>Lucknowi Mutton Galouti</h3>
+                <span class="dish-card__price">₹739</span>
+              </div>
+              <p>Melt-in-the-mouth minced mutton medallions served atop delicate ulta tawa paratha.</p>
+            </div>
+          </article>
+
+          <article class="dish-card span-5">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/ded23d1f1b9abc5b7ceb52b26abfd606.jpg?output-format=webp" alt="Thin Crust Romana Pizza" loading="lazy" />
+            <span class="badge">12" Romana Pie</span>
+            <div class="dish-card__body">
+              <div class="dish-card__head">
+                <h3>Chicken Tikka Romana</h3>
+                <span class="dish-card__price">₹669</span>
+              </div>
+              <p>Hand-stretched 12-inch thin-crust pie topped with smoky chicken tikka and blistered mozzarella.</p>
+            </div>
+          </article>
+
+          <article class="dish-card span-7">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/6a91d962c6caaf5eb1ee68a2e9fd27ad.jpg?output-format=webp" alt="Chicken Dum Pukht Biryani" loading="lazy" />
+            <span class="badge">Slow-Sealed Dum</span>
+            <div class="dish-card__body">
+              <div class="dish-card__head">
+                <h3>Chicken Dum Pukht Biryani</h3>
+                <span class="dish-card__price">₹619</span>
+              </div>
+              <p>Fragrant aged basmati layered with saffron, mint, caramelised shallots, and tender spiced chicken.</p>
+            </div>
+          </article>
+
+          <article class="dish-card span-6">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/8fa8647a570447f01d7d58620d16359c.jpg?output-format=webp" alt="Charcoal Tandoor Skewers" loading="lazy" />
+            <span class="badge">Charcoal Tandoor</span>
+            <div class="dish-card__body">
+              <div class="dish-card__head">
+                <h3>Zafferani Paneer &amp; Skewers</h3>
+                <span class="dish-card__price">₹509</span>
+              </div>
+              <p>Saffron-infused cottage cheese and spiced skewers charred over glowing coals.</p>
+            </div>
+          </article>
+
+          <article class="dish-card span-6">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/dc71250db0feeb3a39dd1a92d2b46693.jpg?output-format=webp" alt="Craft Beer & Bar Bites" loading="lazy" />
+            <span class="badge">Microbrewery Pour</span>
+            <div class="dish-card__body">
+              <div class="dish-card__head">
+                <h3>24K Craft Brews &amp; Cocktails</h3>
+                <span class="dish-card__price">₹250+ / Pint</span>
+              </div>
+              <p>Freshly brewed taproom beers paired with small plates and 16 pages of curated spirits.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="dishes-foot reveal">
+          <a href="menu.html" class="btn btn-gold">EXPLORE FULL MENU (197+ ITEMS) <span class="arrow">→</span></a>
+          <a href="gallery.html" class="btn btn-ghost">VIEW PHOTO GALLERY</a>
+          <button type="button" data-open-reserve class="btn btn-ghost">BOOK A BOOTH</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Stats Capsule -->
+    <section class="section" style="padding-top:20px;">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow center">THE TALE SO FAR</span>
+          <h2 class="h2">Pune's celebrated <em class="gold-text">pour.</em></h2>
+        </div>
+
+        <div class="stats-row reveal">
+          <div class="stat-cell">
+            <div class="stat-num gold-text">4.5★</div>
+            <div class="stat-label">Zomato Dining Rating</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num gold-text">2,379</div>
+            <div class="stat-label">Verified Dining Reviews</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num gold-text">197+</div>
+            <div class="stat-label">Dishes Across 15 Courses</div>
+          </div>
+          <div class="stat-cell">
+            <div class="stat-num gold-text">₹250</div>
+            <div class="stat-label">Approx. Craft Pint</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. The Room / Ambience Bento -->
+    <section class="section">
+      <div class="wrap room-grid">
+        <div class="room__copy reveal">
+          <span class="eyebrow">THE TAPROOM</span>
+          <h2 class="h2">Designed for <em>unhurried nights.</em></h2>
+          <p>
+            Step off Nagar Road into warm architectural lighting, plush booth seating, dedicated quieter dining pockets, and an open-air terrace. Whether you arrive for lunch, evening cocktails, or weekend DJ sets, there is a corner tailored to your mood.
+          </p>
+          <p>
+            Complete with valet and free parking, EV charging stations, and family-friendly hospitality.
+          </p>
+          <button type="button" data-open-reserve class="btn btn-gold">BOOK YOUR TABLE <span class="arrow">→</span></button>
+        </div>
+
+        <div class="room__gallery reveal">
+          <a href="gallery.html" class="gtile tall">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/d680f46d23b9087d99b29bde2e3d4aa5.jpg?output-format=webp" alt="24K Kraft Brewzz evening bar lighting" loading="lazy" />
+            <span>The Main Taproom &amp; Bar</span>
+          </a>
+          <a href="gallery.html" class="gtile">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/d2b36318275defbc268de5c1e61d54ae.jpg?output-format=webp" alt="Booth seating at 24K Kraft Brewzz" loading="lazy" />
+            <span>Plush Booth Seating</span>
+          </a>
+          <a href="gallery.html" class="gtile">
+            <img src="https://b.zmtcdn.com/data/pictures/8/20039838/8cf051336e830c12cd8e7ae83b9e4499.jpg?output-format=webp" alt="Dining hall in Viman Nagar" loading="lazy" />
+            <span>Outdoor &amp; Group Tables</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Guest Reviews Section -->
+    <section class="section">
+      <div class="wrap">
+        <div class="reviews-box reveal">
+          <div class="reviews-box__bg" style="background-image: url('https://b.zmtcdn.com/data/pictures/8/20039838/e13e3ce2570134e24c80a89df802f44e.jpg?output-format=webp');"></div>
+          <div class="reviews-box__inner">
+            <span class="eyebrow center">GUEST VOICES</span>
+            <div class="rating-big gold-text">4.5</div>
+            <div class="stars-gold" aria-label="4.5 out of 5 stars">★★★★★</div>
+            <p class="lede" style="font-size:0.9rem;">Rated across 2,379 Dining &amp; 360 Delivery Reviews on Zomato</p>
+
+            <div class="testi-stage">
+              <div class="testi__item active">
+                <q>Incredible taste across the kitchen — from crisp bar bites to royal Indian plates and freshly poured craft beer.</q>
+                <div class="testi__author">Ayush Jaiswal · 5 ★ Zomato Dining Review</div>
+              </div>
+              <div class="testi__item">
+                <q>The food was good and the vibe was nice. One of the best spots in Viman Nagar for an unhurried evening out.</q>
+                <div class="testi__author">Suchismita Samantaraya · 4 ★ Zomato Dining Review</div>
+              </div>
+              <div class="testi__item">
+                <q>The food was delicious, especially the vegetarian options — Zafferani Paneer Tikka and Romana pizzas stood out.</q>
+                <div class="testi__author">Sumit Sahu · 5 ★ Zomato Dining Review</div>
+              </div>
+              <div class="testi__item">
+                <q>Known across Pune for great food, quick serving, standout decor, fair prices, and good music.</q>
+                <div class="testi__author">Zomato Dining Highlights · Viman Nagar</div>
+              </div>
+            </div>
+
+            <div class="testi-dots" role="tablist" aria-label="Guest reviews navigation">
+              <button type="button" class="testi-dot active" aria-label="Review 1"></button>
+              <button type="button" class="testi-dot" aria-label="Review 2"></button>
+              <button type="button" class="testi-dot" aria-label="Review 3"></button>
+              <button type="button" class="testi-dot" aria-label="Review 4"></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Private Dining & Celebrations Banner -->
+    <section class="section" style="padding-top:20px;">
+      <div class="wrap">
+        <div class="celebrate reveal">
+          <img src="https://b.zmtcdn.com/data/pictures/8/20039838/cf667266d343096d4003c3df9a00c625.jpg?output-format=webp" alt="Private dining and group celebrations at 24K Kraft Brewzz" loading="lazy" />
+          <span class="eyebrow center">PRIVATE DINING &amp; CELEBRATIONS</span>
+          <h2 class="h2">Let the evening begin — <em class="gold-text">together.</em></h2>
+          <p class="lede">
+            From corporate mixers near Viman Nagar IT parks to milestone birthdays and private group feasts, enjoy dedicated dining areas, curated bar packages, DJs, and open-mic energy.
+          </p>
+          <a href="private-dining.html" class="btn btn-gold">PLAN AN EVENT <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Dual Conversion Split -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow center">YOUR TABLE AWAITS</span>
+          <h2 class="h2">Two ways to <em>experience 24K.</em></h2>
+        </div>
+
+        <div class="split-grid reveal">
+          <div class="split__card">
+            <div>
+              <div class="split__meta">DINE IN · VIMAN NAGAR</div>
+              <h3 style="margin-top:10px;">Reserve a Table or Booth</h3>
+              <p style="margin-top:12px;">
+                Open daily from 12:00 PM to 12:00 Midnight. Choose indoor booths, less-noisy dining zones, or breezy outdoor tables with valet parking and EV charging.
+              </p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+              <button type="button" data-open-reserve class="btn btn-gold">RESERVE NOW <span class="arrow">→</span></button>
+              <a href="tel:+918235242424" class="btn btn-ghost">+91 82352 42424</a>
+            </div>
+          </div>
+
+          <div class="split__card">
+            <div>
+              <div class="split__meta">DELIVERY &amp; TAKEAWAY · 4.3 ★</div>
+              <h3 style="margin-top:10px;">Order to Your Door</h3>
+              <p style="margin-top:12px;">
+                Craving our Dum Pukht Biryanis, Royal Kebabs, or Romana Style Pizzas at home? Order online via Zomato or drop by Nagar Road for swift takeaway.
+              </p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">
+              <a href="https://www.zomato.com/pune/24k-kraft-brewzz-viman-nagar/order" target="_blank" rel="noopener" class="btn btn-gold">ORDER ON ZOMATO ↗</a>
+              <a href="menu.html" class="btn btn-ghost">BROWSE MENU</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Watermark Footer -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-watermark" aria-hidden="true">24K KRAFT BREWZZ</div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>24K Kraft Brewzz</h3>
+          <p>Craft microbrewery, full bar &amp; royal kitchen in Viman Nagar, Pune. Approx. ₹2,600 for two with alcohol · ₹250 for a pint of beer.</p>
+          <form class="newsletter-form" aria-label="Join the 24K Club">
+            <input type="email" placeholder="Join the 24K Club — your email" required />
+            <button type="submit" aria-label="Subscribe">→</button>
+          </form>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="menu.html">Full Menu (197+ Dishes)</a></li>
+            <li><a href="gallery.html">Ambience &amp; Food Gallery</a></li>
+            <li><a href="private-dining.html">Private Dining &amp; Events</a></li>
+            <li><a href="contact.html">Visit &amp; Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Hours</h3>
+          <div class="hours-row"><span>Mon – Thu</span><span>12:00 PM – 12:00 AM</span></div>
+          <div class="hours-row"><span>Fri – Sun</span><span>12:00 PM – 12:00 AM</span></div>
+          <div class="hours-row"><span>Happy Hours &amp; DJ</span><span>Evenings</span></div>
+          <div class="hours-row"><span>Takeaway</span><span>Available Daily</span></div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Visit &amp; Desk</h3>
+          <p>Survey 30/3A, 30/3B, 31/1, 32/1, 32/1A &amp; 1B, Nagar Road, Viman Nagar, Pune 411014</p>
+          <ul style="margin-top:14px;">
+            <li><a href="tel:+918235242424">+91 82352 42424</a></li>
+            <li><a href="tel:+917415782424">+91 74157 82424</a></li>
+            <li><a href="https://www.zomato.com/pune/24k-kraft-brewzz-viman-nagar" target="_blank" rel="noopener">Zomato Listing ↗</a></li>
+            <li><a href="https://www.google.com/maps/dir/?api=1&destination=18.5609250582,73.9119517431" target="_blank" rel="noopener">Directions on Google Maps ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 24K Kraft Brewzz · Viman Nagar, Pune</span>
+        <span>Cash, Cards &amp; Digital Payments Accepted · Valet &amp; EV Charging Available</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Table Reservation Modal -->
+  <div id="reserve-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-labelledby="reserve-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close reservation dialog">✕</button>
+      <span class="eyebrow">TABLE RESERVATION</span>
+      <h2 id="reserve-title" class="h2" style="font-size:2.2rem;margin:10px 0 8px;">Reserve your <em>evening.</em></h2>
+      <p style="color:var(--cream-dim);font-size:0.92rem;margin-bottom:22px;">
+        Viman Nagar · Open 12:00 PM – 12:00 Midnight daily. For immediate confirmation call <a href="tel:+918235242424" style="color:var(--gold-hi);">+91 82352 42424</a>.
+      </p>
+      <form class="form-grid">
+        <div class="form-field">
+          <label for="res-name">Name</label>
+          <input id="res-name" name="guest_name" type="text" placeholder="Your full name" required />
+        </div>
+        <div class="form-field">
+          <label for="res-phone">Phone</label>
+          <input id="res-phone" name="phone" type="tel" placeholder="+91 98..." required />
+        </div>
+        <div class="form-field">
+          <label for="res-date">Date</label>
+          <input id="res-date" name="date" type="date" required />
+        </div>
+        <div class="form-field">
+          <label for="res-time">Time</label>
+          <select id="res-time" name="time">
+            <option>1:00 PM (Lunch)</option>
+            <option>2:30 PM (Lunch)</option>
+            <option>7:00 PM (Evening)</option>
+            <option selected>8:30 PM (Prime Taproom)</option>
+            <option>10:00 PM (Late Night)</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="res-guests">Party Size</label>
+          <select id="res-guests" name="guests">
+            <option>2 Guests</option>
+            <option>4 Guests</option>
+            <option>6 Guests</option>
+            <option>8+ Large Group</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="res-zone">Seating Zone</label>
+          <select id="res-zone" name="zone">
+            <option>Indoor Booth Seating</option>
+            <option>Outdoor Seating</option>
+            <option>Less Noisy Dining Area</option>
+            <option>Private Dining Area</option>
+          </select>
+        </div>
+        <div class="form-field full">
+          <button type="submit" class="btn btn-gold" style="width:100%;">CONFIRM TABLE REQUEST →</button>
+        </div>
+        <div class="form-field full">
+          <div class="form-status"></div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

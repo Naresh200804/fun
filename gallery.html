@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery — 24K Kraft Brewzz | Viman Nagar, Pune</title>
+  <meta name="description" content="Explore photography of 24K Kraft Brewzz — Viman Nagar taproom ambience, craft beers, signature cocktails, and royal Indian &amp; global dishes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <canvas class="stars-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="header-left">
+      <button class="menu-trigger" type="button" data-nav-open aria-label="Open navigation menu">
+        <span class="burger" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>MENU</span>
+      </button>
+    </div>
+    <a href="index.html" class="brand-crest" aria-label="24K Kraft Brewzz Home">
+      <svg viewBox="0 0 210 88" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="24K Kraft Brewzz Crest">
+        <defs>
+          <linearGradient id="goldCrest" x1="0" y1="0" x2="210" y2="88" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#9A7A34" /><stop offset="38%" stop-color="#EFD79A" /><stop offset="68%" stop-color="#C9A24B" /><stop offset="100%" stop-color="#F4E6BC" />
+          </linearGradient>
+        </defs>
+        <path d="M52 16 C78 6, 132 6, 158 16" stroke="url(#goldCrest)" stroke-width="1" opacity="0.65" />
+        <polygon points="105,6 108,12 105,18 102,12" fill="url(#goldCrest)" />
+        <text x="105" y="47" text-anchor="middle" fill="url(#goldCrest)" font-family="Cormorant Garamond, serif" font-size="31" font-weight="500" letter-spacing="4">24K</text>
+        <text x="105" y="65" text-anchor="middle" fill="#F6F1E7" font-family="Manrope, sans-serif" font-size="10.5" font-weight="600" letter-spacing="5.5">KRAFT BREWZZ</text>
+        <text x="105" y="79" text-anchor="middle" fill="#C9A24B" font-family="Manrope, sans-serif" font-size="7.5" font-weight="600" letter-spacing="3.2">VIMAN NAGAR · PUNE</text>
+      </svg>
+    </a>
+    <div class="header-right">
+      <a href="https://www.zomato.com/pune/24k-kraft-brewzz-viman-nagar/order" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">ORDER ↗</a>
+      <button type="button" data-open-reserve class="btn btn-gold btn-sm">RESERVE ↗</button>
+    </div>
+  </header>
+
+  <aside class="nav-overlay" aria-hidden="true">
+    <div class="nav-overlay__top">
+      <span class="eyebrow">24K KRAFT BREWZZ</span>
+      <button type="button" class="nav-close" data-nav-close>CLOSE ✕</button>
+    </div>
+    <div class="nav-overlay__grid">
+      <nav class="nav-overlay__main" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link"><span class="num">00</span> Home</a>
+        <a href="story.html" class="nav-link"><span class="num">01</span> Our Story</a>
+        <a href="menu.html" class="nav-link"><span class="num">02</span> The Menu</a>
+        <a href="gallery.html" class="nav-link active"><span class="num">03</span> Gallery</a>
+        <a href="private-dining.html" class="nav-link"><span class="num">04</span> Private Dining &amp; Events</a>
+        <a href="contact.html" class="nav-link"><span class="num">05</span> Visit &amp; Contact</a>
+      </nav>
+      <div class="nav-aside">
+        <div class="nav-aside__block">
+          <h4>Find Us</h4>
+          <p>Nagar Road, Viman Nagar, Pune 411014</p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__media">
+        <img src="https://b.zmtcdn.com/data/pictures/8/20039838/8cf051336e830c12cd8e7ae83b9e4499.jpg?output-format=webp" alt="24K Kraft Brewzz Taproom Gallery" />
+      </div>
+      <div class="page-hero__scrim"></div>
+      <div class="page-hero__inner">
+        <div class="breadcrumb"><a href="index.html">HOME</a> / GALLERY</div>
+        <h1 class="display" style="font-size:clamp(2.8rem,6.5vw,5.4rem);">Inside <em class="gold-text">24K.</em></h1>
+        <p class="lede">Curated moments from our Viman Nagar taproom, outdoor seating, signature bar pours, and royal plates — sourced directly from our Zomato gallery.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="gallery-filters" role="group" aria-label="Gallery category filter">
+          <button type="button" class="pill-tab active" data-gallery-filter="all">All Photos (33)</button>
+          <button type="button" class="pill-tab" data-gallery-filter="ambience">Ambience &amp; Taproom (10)</button>
+          <button type="button" class="pill-tab" data-gallery-filter="food">Food &amp; Craft Pours (23)</button>
+        </div>
+
+        <div id="gallery-grid-root" class="gallery-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-watermark" aria-hidden="true">24K KRAFT BREWZZ</div>
+      <div class="footer-bottom">
+        <span>© 2026 24K Kraft Brewzz · Viman Nagar, Pune</span>
+        <span><a href="index.html">Home</a> · <a href="menu.html">Menu</a> · <a href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="gallery-lightbox" class="modal-backdrop" role="dialog" aria-label="Expanded photo preview">
+    <button type="button" class="modal-close" data-close-lightbox aria-label="Close image">✕</button>
+    <img class="lightbox-img" src="" alt="" />
+  </div>
+
+  <!-- Reservation Modal -->
+  <div id="reserve-modal" class="modal-backdrop" aria-hidden="true" role="dialog">
+    <div class="modal-card">
+      <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
+      <span class="eyebrow">TABLE RESERVATION</span>
+      <h2 class="h2" style="font-size:2.2rem;margin:10px 0 18px;">Reserve your <em>evening.</em></h2>
+      <form class="form-grid">
+        <div class="form-field"><label>Name</label><input name="guest_name" type="text" required /></div>
+        <div class="form-field"><label>Phone</label><input name="phone" type="tel" required /></div>
+        <div class="form-field"><label>Date</label><input name="date" type="date" required /></div>
+        <div class="form-field"><label>Time</label><select name="time"><option>1:00 PM</option><option>7:30 PM</option><option selected>8:30 PM</option><option>10:00 PM</option></select></div>
+        <div class="form-field"><label>Guests</label><select name="guests"><option>2 Guests</option><option>4 Guests</option><option>6+ Guests</option></select></div>
+        <div class="form-field"><label>Seating</label><select name="zone"><option>Indoor Booth</option><option>Outdoor Terrace</option></select></div>
+        <div class="form-field full"><button type="submit" class="btn btn-gold" style="width:100%;">CONFIRM TABLE REQUEST →</button></div>
+        <div class="form-field full"><div class="form-status"></div></div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
